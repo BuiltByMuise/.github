@@ -2,7 +2,7 @@
 
 Simple tools that just work. Study smarter, build faster and keep your projects safe.
 
-**[Store](https://whop.com/muise)** | **[Etsy](https://builtbymuise.etsy.com)** | **[TikTok](https://www.tiktok.com/@builtbymuise)** | **[X](https://x.com/builtbymuise)**
+**[Website](https://muiseinteractive.dev)** | **[Store](https://whop.com/muise)** | **[Etsy](https://builtbymuise.etsy.com)** | **[TikTok](https://www.tiktok.com/@builtbymuise)** | **[X](https://x.com/builtbymuise)**
 
 ### Free here
 
